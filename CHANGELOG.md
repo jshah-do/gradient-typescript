@@ -1,5 +1,74 @@
 # Changelog
 
+## 0.1.0-alpha.3 (2026-07-15)
+
+Full Changelog: [v0.1.0-alpha.2...v0.1.0-alpha.3](https://github.com/digitalocean/gradient-typescript/compare/v0.1.0-alpha.2...v0.1.0-alpha.3)
+
+### Features
+
+* add waitForAgentReady helper for agent deployment polling ([#9](https://github.com/digitalocean/gradient-typescript/issues/9)) ([48a9366](https://github.com/digitalocean/gradient-typescript/commit/48a9366dbb8879bb6a4be7b59a6bba26840d50d9))
+* **api:** include indexing jobs ([646ded0](https://github.com/digitalocean/gradient-typescript/commit/646ded0cc574745d0434903ff2f478bfc11a1d4b))
+* **api:** manual updates ([c96e7e2](https://github.com/digitalocean/gradient-typescript/commit/c96e7e2d5c0a1eb84729ab7a9a563a62160d5304))
+* **api:** manual updates ([573423c](https://github.com/digitalocean/gradient-typescript/commit/573423c3e816b80c0025c192cb0275868d70e565))
+* **api:** manual updates ([e4fc6c8](https://github.com/digitalocean/gradient-typescript/commit/e4fc6c8b4a396d13be24325e1029d8b8ad6e96c0))
+* **api:** remove inf endpoint env ([c1a1565](https://github.com/digitalocean/gradient-typescript/commit/c1a15654a32a9461d1a96615aaf13fc2bb8067d4))
+* **api:** responses ([a8dbcfb](https://github.com/digitalocean/gradient-typescript/commit/a8dbcfb8aef3c4ed5c85d5a46b53b6dea156438b))
+* **api:** update urls for endpoints ([9401035](https://github.com/digitalocean/gradient-typescript/commit/94010354aa2926088a43ae2a11a2b0389f938a3d))
+* knowledge base indexing poller ([#14](https://github.com/digitalocean/gradient-typescript/issues/14)) ([04e35f0](https://github.com/digitalocean/gradient-typescript/commit/04e35f0553c622fe33b422f611bb7f1592346510))
+* **knowledge-bases:** add waitForDatabase polling helper ([#8](https://github.com/digitalocean/gradient-typescript/issues/8)) ([12d1af3](https://github.com/digitalocean/gradient-typescript/commit/12d1af3c82962f420eef7160b8ac043aa96087f7))
+
+
+### Bug Fixes
+
+* **client:** avoid memory leak with abort signals ([5edf737](https://github.com/digitalocean/gradient-typescript/commit/5edf7374ed6828a9a57f10b4320621cc8f4caac0))
+* **client:** avoid removing abort listener too early ([3ae154a](https://github.com/digitalocean/gradient-typescript/commit/3ae154a480f7458aed1b4857b2beeb52019d2798))
+* **client:** improve parameter names ([4f4b57a](https://github.com/digitalocean/gradient-typescript/commit/4f4b57a2248cd7a338f2c908a3cb7303b1468845))
+* **docs/contributing:** correct pnpm link command ([a141b90](https://github.com/digitalocean/gradient-typescript/commit/a141b908dbf5f7c779b2a3cdd5e6124f3602cdb4))
+* **docs:** remove extraneous example object fields ([4556066](https://github.com/digitalocean/gradient-typescript/commit/4556066dfcf2747be52c2ff26913c06b2aecfef6))
+* **internal:** set inference endpoint URL ([dbc385f](https://github.com/digitalocean/gradient-typescript/commit/dbc385f2ddf46f47e9f95f16b1080eeca9e341e0))
+* **internal:** update default chat completions endpoint ([903ae3c](https://github.com/digitalocean/gradient-typescript/commit/903ae3c3ebcd2ecb84cd05a153c03adaddd1575e))
+* **mcp:** correct code tool API endpoint ([7bb1bdb](https://github.com/digitalocean/gradient-typescript/commit/7bb1bdb197897ea33f7043fd9f306af2c2497853))
+* **mcp:** return correct lines on typescript errors ([a0b7314](https://github.com/digitalocean/gradient-typescript/commit/a0b7314d3496c729cb00050108ee019b70a36b7c))
+
+
+### Chores
+
+* break long lines in snippets into multiline ([894a464](https://github.com/digitalocean/gradient-typescript/commit/894a4642af6c5f8037bc7f091cbfc7718f34da99))
+* **ci:** skip lint on metadata-only changes ([ccc937b](https://github.com/digitalocean/gradient-typescript/commit/ccc937bad168cb8faf0c73e2b9ccae4744c0c10c))
+* **client:** do not parse responses with empty content-length ([2088332](https://github.com/digitalocean/gradient-typescript/commit/2088332e6e8b73ac48547ee5ada14948c902e46f))
+* **client:** fix logger property type ([06d50d1](https://github.com/digitalocean/gradient-typescript/commit/06d50d1edc66183d49fb474468c7e9be899c07b5))
+* **client:** restructure abort controller binding ([f3717f4](https://github.com/digitalocean/gradient-typescript/commit/f3717f4f7b74928ae9e9eea3f401758cf7a8cbcf))
+* fix typo in descriptions ([7088522](https://github.com/digitalocean/gradient-typescript/commit/7088522b68c0b684394fde03c978e417907a4c2f))
+* **formatter:** run prettier and eslint separately ([0c1e826](https://github.com/digitalocean/gradient-typescript/commit/0c1e8264f48d826424193841862d58ec56ec0699))
+* formatting fixes ([b2388ec](https://github.com/digitalocean/gradient-typescript/commit/b2388ec757d21bdb00365969af5b083ae1e574b0))
+* **internal/client:** fix form-urlencoded requests ([7962372](https://github.com/digitalocean/gradient-typescript/commit/796237269a108bc75b0092a58125a3fd6ca131cf))
+* **internal:** avoid type checking errors with ts-reset ([ed82e6a](https://github.com/digitalocean/gradient-typescript/commit/ed82e6a458d56de079b3776a545d26b5b82b79f2))
+* **internal:** codegen related update ([44f238e](https://github.com/digitalocean/gradient-typescript/commit/44f238e209193d1072e94c205ab7847a8b2e49e5))
+* **internal:** codegen related update ([a9315e0](https://github.com/digitalocean/gradient-typescript/commit/a9315e00f0e222832c8eb817f54dd2afcbfee1c4))
+* **internal:** codegen related update ([636cf18](https://github.com/digitalocean/gradient-typescript/commit/636cf18b870bdb067825385b28064eeae9611175))
+* **internal:** codegen related update ([dbf1e61](https://github.com/digitalocean/gradient-typescript/commit/dbf1e617922081ecc8607b801fa6ee24e7d0bf51))
+* **internal:** codegen related update ([488bb3e](https://github.com/digitalocean/gradient-typescript/commit/488bb3e89a3779be667911604e04b2ebfc43dd0e))
+* **internal:** codegen related update ([5a8478b](https://github.com/digitalocean/gradient-typescript/commit/5a8478b873394e3b77aa6ab9c0d075459c14197c))
+* **internal:** codegen related update ([560fc6e](https://github.com/digitalocean/gradient-typescript/commit/560fc6ea27660517792ec6c31e53f41801d103fb))
+* **internal:** codegen related update ([facdd7a](https://github.com/digitalocean/gradient-typescript/commit/facdd7a161d4a44460778fa1f55eb9c45d7baaa8))
+* **internal:** improve import alias names ([dbf503e](https://github.com/digitalocean/gradient-typescript/commit/dbf503e3605a75afd6e7ed6ecf465c2085579b09))
+* **internal:** more robust bootstrap script ([fee0da5](https://github.com/digitalocean/gradient-typescript/commit/fee0da51aad99c5297953ef5b0461a5ad57580e6))
+* **internal:** move stringifyQuery implementation to internal function ([9849714](https://github.com/digitalocean/gradient-typescript/commit/9849714c1cc5f7be85abd377f350b6fa7aea1daf))
+* **internal:** remove mock server code ([f148369](https://github.com/digitalocean/gradient-typescript/commit/f1483697df70b139cbd363af7a6922722bc45302))
+* **internal:** tweak CI branches ([4253221](https://github.com/digitalocean/gradient-typescript/commit/42532217955636cc89caa6c46af7dda9923cefea))
+* **internal:** update `actions/checkout` version ([de34e0b](https://github.com/digitalocean/gradient-typescript/commit/de34e0b02e14ff4cb81c859089442855a582e4f8))
+* **internal:** update dependencies to address dependabot vulnerabilities ([a4be935](https://github.com/digitalocean/gradient-typescript/commit/a4be935751834460c5a48442df82d1f44f242911))
+* **internal:** update gitignore ([c0d71e6](https://github.com/digitalocean/gradient-typescript/commit/c0d71e6e5bbd1a84591ee64c97071b05ebdc454e))
+* **internal:** upgrade babel, qs, js-yaml ([bf4d108](https://github.com/digitalocean/gradient-typescript/commit/bf4d108a2cac776d40521dab41d70af0f9ebbb1e))
+* **internal:** upgrade eslint ([8af9e53](https://github.com/digitalocean/gradient-typescript/commit/8af9e53c4eaa695cd9ba4717d3b10b6aa1e6101b))
+* **mcp-server:** improve instructions ([aea1951](https://github.com/digitalocean/gradient-typescript/commit/aea195185a930291acc96e6bbf4ac429b68c47fd))
+* update mock server docs ([7864847](https://github.com/digitalocean/gradient-typescript/commit/7864847f1cb7e010c19311ff65993faf0253783c))
+
+
+### Refactors
+
+* normalize wait-for implementations ([#20](https://github.com/digitalocean/gradient-typescript/issues/20)) ([30419d1](https://github.com/digitalocean/gradient-typescript/commit/30419d1f1b238a5d2fcb4720c9599c66daa78ce9))
+
 ## 0.1.0-alpha.2 (2025-10-16)
 
 Full Changelog: [v0.1.0-alpha.1...v0.1.0-alpha.2](https://github.com/digitalocean/gradient-typescript/compare/v0.1.0-alpha.1...v0.1.0-alpha.2)
